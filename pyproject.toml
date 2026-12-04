@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sparseforge" # e.g., `sparseforge`  
-version = "0.1.0"" # e.g., `0.1.0`
-description = "A package for comparing performance of sparse and dense matrix operations." # e.g., `A package for comparing performance of sparse and dense matrix operations.`
+version = "0.1.0" # e.g., `0.1.0`
+description = "what-does-your-package-do?" # e.g., `A package for comparing performance of sparse and dense matrix operations.`
 authors = [
-    { name = "<Your Name>", email = "<Your Email>" }
+    { name = "<Anniek>", email = "a.vandevelde@student.tudelft.nl" }
 ]
 dependencies =  ["numpy", "pandas", "matplotlib", "time", "scipy.sparse", "os", "urlretrieve", "mesh_utils", "benchmark_operations"]
